@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Journaling - User Journey Interactive Mockup</title>
+    <meta name="description" content="Interactive demonstration of the complete user journey for Career Journaling signup and onboarding process">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Header with Controls -->
+    <header class="app-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <h1>Career Journaling</h1>
+                    <span class="subtitle">User Journey Mockup</span>
+                </div>
+                
+                <div class="control-panel">
+                    <!-- Device Toggle -->
+                    <div class="device-selector">
+                        <label class="control-label">Device View:</label>
+                        <div class="button-group">
+                            <button class="btn btn--sm device-btn active" data-device="desktop">
+                                <i class="fas fa-desktop"></i>
+                                Desktop
+                            </button>
+                            <button class="btn btn--sm device-btn" data-device="tablet">
+                                <i class="fas fa-tablet-alt"></i>
+                                Tablet
+                            </button>
+                            <button class="btn btn--sm device-btn" data-device="mobile">
+                                <i class="fas fa-mobile-alt"></i>
+                                Mobile
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Persona Toggle -->
+                    <div class="persona-selector">
+                        <label class="control-label">User Persona:</label>
+                        <select id="persona-select" class="form-control">
+                            <option value="busy-manager">Busy Manager (35-45)</option>
+                            <option value="ambitious-analyst">Ambitious Analyst (25-35)</option>
+                            <option value="career-changer">Career Changer (30-50)</option>
+                        </select>
+                    </div>
+                    
+                    <!-- Analytics Toggle -->
+                    <div class="analytics-toggle">
+                        <label class="modern-checkbox">
+                            <input type="checkbox" id="show-analytics">
+                            <span class="checkbox-design">
+                                <i class="fas fa-check check-icon"></i>
+                            </span>
+                            <span class="checkbox-text">Show Analytics</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Journey Overview Map -->
+            <section id="journey-overview" class="journey-section active">
+                <div class="section-header">
+                    <h2>Complete User Journey Map</h2>
+                    <p>Interactive visualization of the Career Journaling signup and onboarding experience</p>
+                </div>
+                
+                <div class="journey-map">
+                    <div class="journey-timeline">
+                        <!-- Journey Stage Cards -->
+                        <div class="journey-stage" data-stage="discovery">
+                            <div class="stage-marker">
+                                <div class="stage-number">1</div>
+                                <div class="stage-icon">
+                                    <i class="fas fa-search"></i>
+                                </div>
+                            </div>
+                            <div class="stage-content">
+                                <h3>Discovery</h3>
+                                <p>User finds platform through various channels</p>
+                                <div class="stage-metrics">
+                                    <span class="metric">12% conversion</span>
+                                    <span class="touchpoints">4 touchpoints</span>
+                                </div>
+                                <div class="stage-details">
+                                    <div class="touchpoint-list">
+                                        <span class="touchpoint social">Social Media</span>
+                                        <span class="touchpoint search">Google Search</span>
+                                        <span class="touchpoint referral">Referral</span>
+                                        <span class="touchpoint content">Content Marketing</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="journey-stage" data-stage="landing">
+                            <div class="stage-marker">
+                                <div class="stage-number">2</div>
+                                <div class="stage-icon">
+                                    <i class="fas fa-rocket"></i>
+                                </div>
+                            </div>
+                            <div class="stage-content">
+                                <h3>Landing Page</h3>
+                                <p>First impression and value proposition</p>
+                                <div class="stage-metrics">
+                                    <span class="metric">35% conversion</span>
+                                    <span class="avg-time">2.3min avg</span>
+                                </div>
+                                <div class="stage-details">
+                                    <div class="element-list">
+                                        <span class="element">Hero Section</span>
+                                        <span class="element">Social Proof</span>
+                                        <span class="element">Benefits</span>
+                                        <span class="element">CTA Button</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="journey-stage" data-stage="signup">
+                            <div class="stage-marker">
+                                <div class="stage-number">3</div>
+                                <div class="stage-icon">
+                                    <i class="fas fa-user-plus"></i>
+                                </div>
+                            </div>
+                            <div class="stage-content">
+                                <h3>Signup Form</h3>
+                                <p>Enhanced form with micro-interactions</p>
+                                <div class="stage-metrics">
+                                    <span class="metric">85% conversion</span>
+                                    <span class="avg-time">45s avg</span>
+                                </div>
+                                <div class="stage-details">
+                                    <div class="feature-list">
+                                        <span class="feature">Floating Labels</span>
+                                        <span class="feature">Voice Input</span>
+                                        <span class="feature">Progress Bar</span>
+                                        <span class="feature">Social Login</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="journey-stage" data-stage="profile">
+                            <div class="stage-marker">
+                                <div class="stage-number">4</div>
+                                <div class="stage-icon">
+                                    <i class="fas fa-user-cog"></i>
+                                </div>
+                            </div>
+                            <div class="stage-content">
+                                <h3>Profile Setup</h3>
+                                <p>Progressive onboarding flow</p>
+                                <div class="stage-metrics">
+                                    <span class="metric">78% completion</span>
+                                    <span class="avg-time">2min avg</span>
+                                </div>
+                                <div class="stage-details">
+                                    <div class="field-list">
+                                        <span class="field">Job Title</span>
+                                        <span class="field">Career Goal</span>
+                                        <span class="field">Experience Level</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="journey-stage" data-stage="success">
+                            <div class="stage-marker">
+                                <div class="stage-number">5</div>
+                                <div class="stage-icon">
+                                    <i class="fas fa-trophy"></i>
+                                </div>
+                            </div>
+                            <div class="stage-content">
+                                <h3>Success State</h3>
+                                <p>Completion celebration and next steps</p>
+                                <div class="stage-metrics">
+                                    <span class="metric">92% engagement</span>
+                                    <span class="actions">3 key actions</span>
+                                </div>
+                                <div class="stage-details">
+                                    <div class="action-list">
+                                        <span class="action">Calendar Integration</span>
+                                        <span class="action">First Entry Prompt</span>
+                                        <span class="action">Onboarding Email</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="journey-stage" data-stage="first-journal">
+                            <div class="stage-marker">
+                                <div class="stage-number">6</div>
+                                <div class="stage-icon">
+                                    <i class="fas fa-pen"></i>
+                                </div>
+                            </div>
+                            <div class="stage-content">
+                                <h3>First Journal</h3>
+                                <p>Guided first journaling experience</p>
+                                <div class="stage-metrics">
+                                    <span class="metric">67% completion</span>
+                                    <span class="avg-time">8min avg</span>
+                                </div>
+                                <div class="stage-details">
+                                    <div class="component-list">
+                                        <span class="component">Tutorial</span>
+                                        <span class="component">Template</span>
+                                        <span class="component">Progress Tracking</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="journey-stage" data-stage="reminders">
+                            <div class="stage-marker">
+                                <div class="stage-number">7</div>
+                                <div class="stage-icon">
+                                    <i class="fas fa-bell"></i>
+                                </div>
+                            </div>
+                            <div class="stage-content">
+                                <h3>Weekly Reminder</h3>
+                                <p>Habit formation through reminders</p>
+                                <div class="stage-metrics">
+                                    <span class="metric">45% open rate</span>
+                                    <span class="channels">3 channels</span>
+                                </div>
+                                <div class="stage-details">
+                                    <div class="channel-list">
+                                        <span class="channel">Email</span>
+                                        <span class="channel">Push Notification</span>
+                                        <span class="channel">Calendar</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="journey-stage" data-stage="analytics">
+                            <div class="stage-marker">
+                                <div class="stage-number">8</div>
+                                <div class="stage-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                            </div>
+                            <div class="stage-content">
+                                <h3>Long-term Analytics</h3>
+                                <p>Insights and growth visualization</p>
+                                <div class="stage-metrics">
+                                    <span class="metric">73% retention</span>
+                                    <span class="features">3 key features</span>
+                                </div>
+                                <div class="stage-details">
+                                    <div class="feature-list">
+                                        <span class="feature">Progress Charts</span>
+                                        <span class="feature">Skill Tracking</span>
+                                        <span class="feature">Goal Achievement</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Overall Journey Metrics -->
+                <div class="journey-summary">
+                    <div class="summary-cards">
+                        <div class="summary-card">
+                            <div class="card-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="card-content">
+                                <h3>Overall Conversion</h3>
+                                <div class="metric-value">8.2%</div>
+                                <div class="metric-trend">+1.3% vs last month</div>
+                            </div>
+                        </div>
+                        
+                        <div class="summary-card">
+                            <div class="card-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="card-content">
+                                <h3>Avg Journey Time</h3>
+                                <div class="metric-value">7.3 days</div>
+                                <div class="metric-trend">-0.8 days vs last month</div>
+                            </div>
+                        </div>
+                        
+                        <div class="summary-card">
+                            <div class="card-icon">
+                                <i class="fas fa-mouse-pointer"></i>
+                            </div>
+                            <div class="card-content">
+                                <h3>Touchpoints to Convert</h3>
+                                <div class="metric-value">3.2</div>
+                                <div class="metric-trend">-0.4 vs last month</div>
+                            </div>
+                        </div>
+                        
+                        <div class="summary-card">
+                            <div class="card-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <div class="card-content">
+                                <h3>Mobile Conversion</h3>
+                                <div class="metric-value">6.8%</div>
+                                <div class="metric-trend">+0.9% vs desktop</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Detailed Stage View -->
+            <section id="stage-detail" class="journey-section">
+                <div class="section-header">
+                    <button class="btn btn--secondary back-btn">
+                        <i class="fas fa-arrow-left"></i>
+                        Back to Overview
+                    </button>
+                    <div class="stage-header">
+                        <h2 id="stage-title">Stage Details</h2>
+                        <p id="stage-description">Detailed view of the selected journey stage</p>
+                    </div>
+                </div>
+                
+                <!-- Device Preview Container -->
+                <div class="device-preview-container">
+                    <div class="device-frame desktop-frame">
+                        <div class="device-screen">
+                            <div id="stage-content" class="screen-content">
+                                <!-- Dynamic content will be loaded here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Stage Analytics Panel -->
+                <div class="analytics-panel hidden">
+                    <div class="panel-header">
+                        <h3>Stage Analytics</h3>
+                        <button class="panel-toggle">
+                            <i class="fas fa-chart-bar"></i>
+                        </button>
+                    </div>
+                    <div class="panel-content">
+                        <div class="analytics-grid">
+                            <div class="analytics-chart">
+                                <h4>Conversion Funnel</h4>
+                                <div class="chart-container" style="position: relative; height: 200px;">
+                                    <canvas id="conversion-chart"></canvas>
+                                </div>
+                            </div>
+                            <div class="analytics-metrics">
+                                <h4>Key Metrics</h4>
+                                <div class="metrics-list" id="stage-metrics">
+                                    <!-- Dynamic metrics -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Micro-interactions Preview -->
+                <div class="interactions-preview">
+                    <h3>Micro-interactions Preview</h3>
+                    <div class="interaction-demos" id="interaction-demos">
+                        <!-- Dynamic interaction demos -->
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    
+    <!-- User Persona Modal -->
+    <div class="modal hidden" id="persona-modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>User Persona Details</h3>
+                <button class="modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body" id="persona-details">
+                <!-- Dynamic persona content -->
+            </div>
+        </div>
+    </div>
+    
+    <!-- Pain Points & Delight Moments Overlay -->
+    <div class="insights-overlay hidden" id="insights-overlay">
+        <div class="insights-content">
+            <div class="insight-section pain-points">
+                <h4>
+                    <i class="fas fa-exclamation-triangle"></i>
+                    Pain Points
+                </h4>
+                <ul id="pain-points-list">
+                    <!-- Dynamic pain points -->
+                </ul>
+            </div>
+            <div class="insight-section delight-moments">
+                <h4>
+                    <i class="fas fa-heart"></i>
+                    Delight Moments
+                </h4>
+                <ul id="delight-moments-list">
+                    <!-- Dynamic delight moments -->
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Floating Action Button -->
+    <div class="fab-container">
+        <button class="fab" id="insights-fab">
+            <i class="fas fa-lightbulb"></i>
+        </button>
+        <div class="fab-tooltip">View Insights</div>
+    </div>
+</body>
+</html>
